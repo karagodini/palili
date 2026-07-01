@@ -446,6 +446,143 @@ h1, h2, body {
     z-index: 1;
 }
 
+.about-header {
+    background: url(https://palili.ru/wp-content/uploads/2026/06/about.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+}
+
+.about-header .bg-black {
+    position: absolute;
+    width: 100%;
+    height: 500px;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+}
+
+.about-header h1 {
+    font-size: 3.75rem;
+    letter-spacing: 0.025em;
+    color: hsl(40 10% 96%);
+    z-index: 1;
+    position: relative;
+}
+
+.about-container-1 {
+    margin-top: 50px;
+    padding: 50px;
+}
+
+.about-container-1 h2 {
+    font-size: 1.875rem;
+    font-weight: 400;
+    color: hsl(0 0% 12%);
+}
+
+.about-container-1 p {
+    color: hsl(40 5% 45%);
+    font-size: 1.125rem;
+    width: 70%;
+    line-height: 25px;
+}
+
+.about-container-2 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 50px 0;
+    margin: 0 50px;
+    border-top: 1px solid hsl(40 5% 85%);
+    border-bottom: 1px solid hsl(40 5% 85%);
+}
+
+.about-container-2 .left {
+
+}
+
+.about-container-2 .right {
+
+}
+
+.about-container-2 h3 {
+    font-size: 1.25rem;
+    font-weight: 400;
+}
+
+.about-container-2 p {
+    color: hsl(40 5% 45%);
+    font-size: 0.875rem;
+    width: 60%;
+    line-height: 25px;
+}
+
+.about-container-3 {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about-container-3 .text {
+    font-style: italic;
+    font-size: 1.5rem;
+    color: hsl(0 0% 12%);
+}
+
+.about-container-3 .desc {
+    text-transform: uppercase;
+    color: hsl(40 5% 45%);
+    letter-spacing: 0.1em;
+}
+
+.about-container-4 {
+    margin-top: 50px;
+    padding: 50px;
+    border-top: 1px solid hsl(40 5% 85%);
+    text-align: center;
+}
+
+.about-container-4 .top {
+    text-transform: uppercase;
+    color: hsl(40 5% 45%);
+    letter-spacing: 0.3em;
+    font-size: 0.75rem;
+}
+
+.about-container-4 h2 {
+    font-size: 2.25rem;
+    font-weight: 400;
+    color: hsl(0 0% 12%);
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.about-container-4 .desc {
+    font-style: italic;
+    color: hsl(40 5% 45%);
+}
+
+.about-container-4 a {
+    text-transform: uppercase;
+    color: hsl(40 5% 96%);
+    letter-spacing: 0.1em;
+    font-weight: 500;
+    font-size: 0.875rem;
+    background: hsl(0 0% 12%);
+    border-radius: 10px;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 200px;
+    margin: 0 auto;
+    margin-top: 40px;
+}
+
 footer {
     margin-top: 50px;
     padding: 50px;
